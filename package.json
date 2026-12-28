@@ -1,0 +1,22 @@
+{
+  "name": "board-game-navigator-anywhere",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4174 --strictPort",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@azure/msal-browser": "^4.0.0",
+    "css-select": "^5.1.0",
+    "domutils": "^3.2.2",
+    "htmlparser2": "^10.0.0",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0",
+    "vite": "^6.0.0"
+  }
+}
